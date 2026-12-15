@@ -6,20 +6,24 @@
 
 ### 嗨，我是 Oscar 👋
 
-生活里碰到麻烦，我总会想，**这事能不能让电脑帮我做？**
+我喜欢背着包去看没见过的风景。平时遇到点麻烦，我总会想，**能不能写个程序解决它？**
 
-有时我自己写代码，有时跟 AI 一起 Vibe Coding。下次再遇到同样的问题，就能用上自己做的工具了。
+改简历、查讲义、翻箱倒柜找转接头，都成了我写代码、和 AI 一起 Vibe Coding 的理由。
 
-<a href="https://github.com/OscarJHLin/resume_system"><img src="./assets/paper.svg" width="26" height="26" align="absmiddle" alt="拼履源码"></a>　**[拼履](https://github.com/OscarJHLin/resume_system)**　　　投不同岗位时，从自己的经历里挑几段，拖进简历就能导出。[下载](https://github.com/OscarJHLin/resume_system/releases/latest)
+<p align="center">
+  <a href="https://github.com/OscarJHLin/resume_system"><img width="49%" src="./assets/pinlu.svg" alt="拼履 · 按岗位挑经历，拼好一份简历"></a>
+  <a href="https://github.com/OscarJHLin/zhixu"><img width="49%" src="./assets/zhixu.svg" alt="知序 · 问 AI，也能翻回讲义看原文"></a>
+  <br>
+  <a href="https://github.com/OscarJHLin/guiwei"><img width="49%" src="./assets/guiwei.svg" alt="归位 · 搜物品找位置，扫盒子看清单"></a>
+  <a href="https://github.com/OscarJHLin/photo-size-tool"><img width="49%" src="./assets/shrink.svg" alt="照片压缩 · 按像素和文件大小压好报名照"></a>
+</p>
 
-<a href="https://github.com/OscarJHLin/zhixu"><img src="./assets/book.svg" width="26" height="26" align="absmiddle" alt="知序源码"></a>　**[知序](https://github.com/OscarJHLin/zhixu)**　　　复习时想不起哪页讲过？问问 AI，再跟着引用翻回自己的讲义。
-
-<a href="https://github.com/OscarJHLin/guiwei"><img src="./assets/box.svg" width="26" height="26" align="absmiddle" alt="归位源码"></a>　**[归位](https://github.com/OscarJHLin/guiwei)**　　　搜「转接头」找到收纳盒，扫盒子上的码也能看到里面有什么。
-
-<a href="https://github.com/OscarJHLin/photo-size-tool"><img src="./assets/photo.svg" width="26" height="26" align="absmiddle" alt="照片压缩源码"></a>　**[照片压缩](https://github.com/OscarJHLin/photo-size-tool)**　报名照要小于 50 KB？按像素和大小要求，在本机压好。[下载](https://github.com/OscarJHLin/photo-size-tool/releases/latest)
+下载桌面版　[拼履](https://github.com/OscarJHLin/resume_system/releases/latest)　·　[照片压缩](https://github.com/OscarJHLin/photo-size-tool/releases/latest)
 
 ### 还有些东西，纯粹是因为我想做
 
-<a href="https://oscarjhlin.github.io/kanshan-balatro/"><img src="./assets/cards.svg" width="26" height="26" align="absmiddle" alt="在线试玩看山牌局"></a>　**[看山牌局](https://github.com/OscarJHLin/kanshan-balatro)**　我想试试，一局牌能不能讲清辛普森悖论。[来玩一局](https://oscarjhlin.github.io/kanshan-balatro/)
+<a href="https://oscarjhlin.github.io/biwupai/"><img width="100%" src="./assets/biwupai.svg" alt="比武牌 · 回合制卡牌游戏，点这里和电脑来一局"></a>
 
-<a href="https://github.com/OscarJHLin?tab=repositories&amp;type=public&amp;language=python"><img src="./assets/nodes.svg" width="26" height="26" align="absmiddle" alt="公开的 Python 项目"></a>　**[模型实验](https://github.com/OscarJHLin?tab=repositories&type=public&language=python)**　[几台电脑能不能一起跑模型？](https://github.com/OscarJHLin/asc)　[模型怎样记住过去的事？](https://github.com/OscarJHLin/ldsg)
+[源码与联机](https://github.com/OscarJHLin/biwupai)　·　[47 张卡面](https://oscarjhlin.github.io/biwupai/美术方案/预览.html)　·　[手牌动效](https://oscarjhlin.github.io/biwupai/美术方案/手牌动效预览.html)
+
+<a href="https://github.com/OscarJHLin?tab=repositories&amp;type=public&amp;language=python"><img src="./assets/nodes.svg" width="24" height="24" align="absmiddle" alt="公开的 Python 项目"></a>　**模型实验**　[几台电脑能不能一起跑模型？](https://github.com/OscarJHLin/asc)　[模型怎样记住过去的事？](https://github.com/OscarJHLin/ldsg)

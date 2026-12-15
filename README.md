@@ -1,5 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/night.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/sunset.svg">
   <img src="./assets/sunset.svg" width="100%" alt="OscarJHLin · 一只背着小包的橘猫，坐在湖边看雪山">
 </picture>
 
